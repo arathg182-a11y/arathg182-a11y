@@ -26,10 +26,10 @@ Asistente local de voz para Windows con automatización, control de apps y flujo
 Plataforma SaaS para gestión técnica, dispositivos, jobs y operaciones de servicio.
 
 ### M-yIA
-Plataforma enfocada en tecnología, aprendizaje e inteligencia artificial aplicada.
+Proyecto tecnológico enfocado en IA aplicada, aprendizaje y plataformas inteligentes.
 
 ### MotoBrain-Local
-Sistema local inteligente para Android usando herramientas local-first.
+Sistema local inteligente para Android usando Termux y herramientas local-first.
 
 ### Sky Technologies Latam
 Base de proyectos tecnológicos, software y soluciones digitales.
@@ -43,4 +43,9 @@ Proyecto web enfocado en experiencia digital, lectura y herramientas inteligente
 
 ```txt
 Python · JavaScript · FastAPI · Next.js · PowerShell · Termux · GitHub · IA · Automatización
+Contacto
+Web: https://skytechnologieslatam.com
+GitHub: https://github.com/arathg182-a11y
+Instagram: @arath.g.r
+
 Construyendo tecnología real, paso a paso.
