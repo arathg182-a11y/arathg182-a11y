@@ -43,9 +43,16 @@ Proyecto web enfocado en experiencia digital, lectura y herramientas inteligente
 
 ```txt
 Python · JavaScript · FastAPI · Next.js · PowerShell · Termux · GitHub · IA · Automatización
-Contacto
-Web: https://skytechnologieslatam.com
-GitHub: https://github.com/arathg182-a11y
-Instagram: @arath.g.r
+```
 
-Construyendo tecnología real, paso a paso.
+---
+
+## Contacto
+
+- Web: https://skytechnologieslatam.com
+- GitHub: https://github.com/arathg182-a11y
+- Instagram: @arath.g.r
+
+---
+
+> Construyendo tecnología real, paso a paso.
